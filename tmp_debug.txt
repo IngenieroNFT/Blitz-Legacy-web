@@ -1,0 +1,177 @@
+Extracted 342 media files
+rId map entries: 342
+oneCellAnchor: 342 anchors
+twoCellAnchor: 0 anchors
+
+Total mapped images: 342
+Column distribution (0-indexed): [(11, 114), (12, 114), (13, 114)]
+
+Column M (index 12) - 114 images:
+  Excel row 4: image32.png
+  Excel row 5: image54.png
+  Excel row 6: image34.png
+  Excel row 7: image36.png
+  Excel row 8: image62.png
+  Excel row 9: image52.png
+  Excel row 10: image48.png
+  Excel row 11: image47.png
+  Excel row 12: image25.png
+  Excel row 13: image89.png
+  Excel row 14: image38.png
+  Excel row 15: image42.png
+  Excel row 16: image23.png
+  Excel row 17: image50.png
+  Excel row 18: image45.png
+  Excel row 19: image41.png
+  Excel row 20: image21.png
+  Excel row 21: image28.png
+  Excel row 22: image40.png
+  Excel row 23: image13.png
+  Excel row 24: image43.png
+  Excel row 25: image58.png
+  Excel row 26: image67.png
+  Excel row 27: image82.png
+  Excel row 28: image66.png
+  Excel row 29: image69.png
+  Excel row 30: image88.png
+  Excel row 31: image78.png
+  Excel row 32: image79.png
+  Excel row 33: image65.png
+  Excel row 34: image76.png
+  Excel row 35: image74.png
+  Excel row 36: image64.png
+  Excel row 37: image94.png
+  Excel row 38: image73.png
+  Excel row 39: image93.png
+  Excel row 40: image101.png
+  Excel row 41: image80.png
+  Excel row 42: image95.png
+  Excel row 43: image86.png
+
+Column L (index 11) - 114 images:
+  Excel row 4: image142.png
+  Excel row 5: image4.png
+  Excel row 6: image16.png
+  Excel row 7: image5.png
+  Excel row 8: image98.png
+
+Saved mapping.json
+
+Row -> CharID sample: [(4, 'H1'), (5, 'H2'), (6, 'H3'), (7, 'H4'), (8, 'H5'), (9, 'H6'), (10, 'H7'), (11, 'H8'), (12, 'H9'), (13, 'H10')]
+  H1 (row 4) -> image32.png
+  H2 (row 5) -> image54.png
+  H3 (row 6) -> image34.png
+  H4 (row 7) -> image36.png
+  H5 (row 8) -> image62.png
+  H6 (row 9) -> image52.png
+  H7 (row 10) -> image48.png
+  H8 (row 11) -> image47.png
+  H9 (row 12) -> image25.png
+  H10 (row 13) -> image89.png
+  H11 (row 14) -> image38.png
+  H12 (row 15) -> image42.png
+  H13 (row 16) -> image23.png
+  H14 (row 17) -> image50.png
+  H15 (row 18) -> image45.png
+  H16 (row 19) -> image41.png
+  H17 (row 20) -> image21.png
+  H18 (row 21) -> image28.png
+  H19 (row 22) -> image40.png
+  H20 (row 23) -> image13.png
+  H21 (row 24) -> image43.png
+  H22 (row 25) -> image58.png
+  H23 (row 26) -> image67.png
+  T1 (row 27) -> image82.png
+  T2 (row 28) -> image66.png
+  T3 (row 29) -> image69.png
+  T4 (row 30) -> image88.png
+  T5 (row 31) -> image78.png
+  T6 (row 32) -> image79.png
+  T7 (row 33) -> image65.png
+  T8 (row 34) -> image76.png
+  T9 (row 35) -> image74.png
+  T10 (row 36) -> image64.png
+  T11 (row 37) -> image94.png
+  T12 (row 38) -> image73.png
+  T13 (row 39) -> image93.png
+  T14 (row 40) -> image101.png
+  T15 (row 41) -> image80.png
+  T16 (row 42) -> image95.png
+  T17 (row 43) -> image86.png
+  T18 (row 44) -> image112.png
+  T19 (row 45) -> image162.png
+  T20 (row 46) -> image117.png
+  T21 (row 47) -> image108.png
+  T22 (row 48) -> image111.png
+  T23 (row 49) -> image114.png
+  T24 (row 50) -> image135.png
+  T25 (row 51) -> image113.png
+  T26 (row 52) -> image110.png
+  T27 (row 53) -> image124.png
+  T28 (row 54) -> image118.png
+  T29 (row 55) -> image147.png
+  T30 (row 56) -> image131.png
+  T31 (row 57) -> image138.png
+  T32 (row 58) -> image136.png
+  T33 (row 59) -> image152.png
+  T34 (row 60) -> image140.png
+  T35 (row 61) -> image141.png
+  T36 (row 62) -> image146.png
+  T37 (row 63) -> image151.png
+  T38 (row 64) -> image156.png
+  T39 (row 65) -> image161.png
+  T40 (row 66) -> image168.png
+  T41 (row 67) -> image170.png
+  T42 (row 68) -> image163.png
+  T43 (row 69) -> image190.png
+  T44 (row 70) -> image191.png
+  T45 (row 71) -> image184.png
+  T46 (row 72) -> image176.png
+  T47 (row 73) -> image210.png
+  T48 (row 74) -> image180.png
+  T49 (row 75) -> image214.png
+  T50 (row 76) -> image182.png
+  T51 (row 77) -> image192.png
+  T52 (row 78) -> image213.png
+  T53 (row 79) -> image225.png
+  T54 (row 80) -> image218.png
+  T55 (row 81) -> image197.png
+  T56 (row 82) -> image221.png
+  T57 (row 83) -> image227.png
+  T58 (row 84) -> image220.png
+  T59 (row 85) -> image209.png
+  T60 (row 86) -> image217.png
+  T61 (row 87) -> image232.png
+  T62 (row 88) -> image299.png
+  T63 (row 89) -> image256.png
+  T64 (row 90) -> image228.png
+  T65 (row 91) -> image252.png
+  T66 (row 92) -> image239.png
+  T67 (row 93) -> image240.png
+  T68 (row 94) -> image241.png
+  T69 (row 95) -> image262.png
+  T70 (row 96) -> image264.png
+  T71 (row 97) -> image263.png
+  T72 (row 98) -> image250.png
+  T73 (row 99) -> image268.png
+  T74 (row 100) -> image260.png
+  T75 (row 101) -> image269.png
+  T76 (row 102) -> image297.png
+  T77 (row 103) -> image270.png
+  T78 (row 104) -> image313.png
+  T79 (row 105) -> image279.png
+  T80 (row 106) -> image284.png
+  T81 (row 107) -> image287.png
+  T82 (row 108) -> image285.png
+  T83 (row 109) -> image306.png
+  T84 (row 110) -> image295.png
+  T85 (row 111) -> image281.png
+  T86 (row 112) -> image328.png
+  T87 (row 113) -> image304.png
+  T88 (row 114) -> image324.png
+  T89 (row 115) -> image308.png
+  T90 (row 116) -> image318.png
+  T91 (row 117) -> image323.png
+
+Matched 114 characters to images
+Saved char_images.json

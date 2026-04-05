@@ -1,0 +1,262 @@
+
+===== SHEET: BD (999 rows x 27 cols) =====
+R3:  | Nombre | nuevo nombre | Arena | Tipo | Ataque | Vida | Momentum | Habilidad |  |  | ORIGINAL | NUEVO | T-PPOSE | Faccion | Rareza | Descripcion | base |  | Descripcion completa |  |  |  |  | 
+R4: H1 | Bukk | Bruk | 1.0 | Heroe | 20.0 | 360.0 |  | Sin habilidad. |  |  |  |  |  | Iron Order | Standard | The image shows a large, muscular, orc-l | Generate a 3d cartoon model of my charac | **Art Style**: 3D cartoon like Clash min | Generates a 3D cartoon model of my chara |  |  |  |  | 
+R5: H2 | PIPER | Piren | 1.0 | Heroe | 20.0 | 300.0 | Final de ronda | Cada 3 rondas hace +20 DMG al hÚroe enem |  |  |  |  |  | Iron Order | Standard | This character is a cheerful, cartoon-st | Generate a 3d cartoon model of my charac | **Art Style**: 3D cartoon like Clash min | Generate a 3d cartoon model of my charac |  |  |  |  | 
+R6: H3 | LYON | Nixleon | 1.0 | Heroe | 20.0 | 280.0 | Inicio de ronda | Cuando una tropa aliada entra a la arena |  |  |  |  |  | Iron Order | Standard | The image features a stylized, muscular  | Generate a 3d cartoon model of my charac | **Art Style**: 3D cartoon like Clash min | Generate a 3d cartoon model of my charac |  |  |  |  | 
+R7: H4 | GROTH | Gragg | 1.0 | Heroe | 20.0 | 300.0 | otra tropa entra | Cuando una tropa aliada entra en la aren |  |  |  |  |  | Wild Root | Standard | This character is a small, cartoonish fi | Generate a 3d cartoon model of my charac | **Art Style**: 3D cartoon like Clash min | Generate a 3d cartoon model of my charac |  |  |  |  | 
+R8: H5 | BLUE | Blum | 2.0 | Heroe | 20.0 | 300.0 | Al entrar | Cuando una tropa aliada entra a la arena |  |  |  |  |  | Val Kyn | Standard | This character is a fierce, cartoon-styl | Generate a 3d cartoon model of my charac | **Art Style**: 3D cartoon like Clash min | Generate a 3d cartoon model of my charac |  |  |  |  | 
+R9: H6 | LUSBAAL | Luviel | 3.0 | Heroe | 20.0 | 300.0 | Final de ronda | si el hÚroe enemigo tiene 35% HP o menos |  |  |  |  |  | The Hollowed | Standard | This character exudes dark power and con | Generate a 3d cartoon model of my charac | **Art Style**: 3D cartoon like Clash min | Generate a 3d cartoon model of my charac |  |  |  |  | 
+R10: H7 | Miranda | Myndra | 4.0 | Heroe | 20.0 | 300.0 | Final de ronda | si hay 5 tropas en la arena, Miranda inf |  |  |  |  |  | Val Kyn | Advanced | The image shows a cute, stylized female  | Generate a 3d cartoon model of my charac | **Art Style**: 3D cartoon like Clash min | Generate a 3d cartoon model of my charac |  |  |  |  | 
+R11: H8 | KROGNAR | Kromar | 5.0 | Heroe | 30.0 | 280.0 | sin habilidad |  |  |  |  |  |  | The Hollowed | Advanced | This cartoon-style character is a fierce | Generate a 3d cartoon model of my charac | **Art Style**: 3D cartoon like Clash min | Generate a 3d cartoon model of my charac |  |  |  |  | 
+R12: H9 | BLURP | Glump | 6.0 | Heroe | 20.0 | 300.0 | Inicio de ronda | en las rondas 1 y 8, mejora las habilida |  |  |  |  |  | Wild Root | Advanced | The image features a plump, green, frog- | Generate a 3d cartoon model of my charac | **Art Style**: 3D cartoon like Clash min | Generate a 3d cartoon model of my charac |  |  |  |  | 
+R13: H10 | JARKOS | Zarkos | 7.0 | Heroe | 20.0 | 320.0 | Inicio de ronda | mejora las Tropas y criaturas en combate |  |  |  |  |  | Iron Order | Advanced | The image shows a stylized, cartoonish m | Generate a 3d cartoon model of my charac | **Art Style**: 3D cartoon like Clash min | Generate a 3d cartoon model of my charac |  |  |  |  | 
+R14: H11 | WAKAN | Wakkai | 7.0 | Heroe | 20.0 | 300.0 | Inicio de ronda | Cura +10 HP a la primera tropa da±ada co |  |  |  |  |  | Wild Root | Advanced | This character is a joyful, cartoon-styl | Generate a 3d cartoon model of my charac | **Art Style**: 3D cartoon like Clash min | Generate a 3d cartoon model of my charac |  |  |  |  | 
+R15: H12 | JIN | Jin | 8.0 | Heroe | 20.0 | 300.0 | Final de ronda | If Jin doesnÆt fight in a round, he gets |  |  |  |  |  | Iron Order | Elite | The image depicts a stylized, white, ant | Generate a 3d cartoon model of my charac | **Art Style**: 3D cartoon like Clash min | Generates a 3D cartoon model of my chara |  |  |  |  | 
+R16: H13 | HINDAYA | Vindra | 9.0 | Heroe | 20.0 | 300.0 | Inicio de ronda | lanza un encanto a la primera tropa enem |  |  |  |  |  | Val Kyn | Elite | This character is a charming and agile f | Generate a 3d cartoon model of my charac | **Art Style**: 3D cartoon like Clash min | Generate a 3d cartoon model of my charac |  |  |  |  | 
+R17: H14 | GIDROCK | Gadrum | 10.0 | Heroe | 0.0 | 310.0 | Despues del combate | Gidrock matara a todas las tropas enemig |  |  |  |  |  | Mecha Legion | Elite | This character is a powerful, cartoon-st | Generate a 3d cartoon model of my charac | **Art Style**: 3D cartoon like Clash min | Generate a 3d cartoon model of my charac |  |  |  |  | 
+R18: H15 | RODERICH | Rodrick | 11.0 | Heroe | 20.0 | 300.0 | Antes del combate | cuando baja a luchar, si Roderich tiene  |  |  |  |  |  | Iron Order | Elite | The image displays a stylized, cartoonis | Generate a 3d cartoon model of my charac | **Art Style**: 3D cartoon like Clash min | Generate a 3d cartoon model of my charac |  |  |  |  | 
+R19: H16 | HARUAKI | Xikaru | 11.0 | Heroe | 20.0 | 280.0 | Final de ronda | cura 10 hp a las unidades (hÚroe y tropa |  |  |  |  |  | Wild Root | Elite | This character is a nature guardian with | Generate a 3d cartoon model of my charac | **Art Style**: 3D cartoon like Clash min | Generate a 3d cartoon model of my charac |  |  |  |  | 
+R20: H17 | STINKY | Skunky   | 12.0 | Heroe | 20.0 | 290.0 | Final de ronda | si no ha luchador en esa ronda, hace +10 |  |  |  |  |  | Val Kyn | Legacy | The image features a stylized female cha | Generate a 3d cartoon model of my charac | **Art Style**: 3D cartoon like Clash min | Generates a 3D cartoon model of my chara |  |  |  |  | 
+R21: H18 | Sicksy TD | sixy ML | 13.0 | Heroe | 20.0 | 300.0 | Antes del combate | inflige 30 de da±o si lucha contra la mi |  |  |  |  |  | Mecha Legion | Legacy | The image shows a menacing, stylized, an | Generate a 3d cartoon model of my charac | **Art Style**: 3D cartoon like Clash min | Generate a 3d cartoon model of my charac |  |  |  |  | 
+R22: H19 | SICKSY | Sixy   | 13.0 | Heroe | 20.0 | 320.0 | Antes del combate | hace +20 DMG si lucha contra el mismo en |  |  |  |  |  | Mecha Legion | Legacy | The image shows a stylized, cartoonish f | Generate a 3d cartoon model of my charac | **Art Style**: 3D cartoon like Clash min | Generate a 3d cartoon model of my charac |  |  |  |  | 
+R23: H20 | Kadria | Kendra | 14.0 | Heroe | 20.0 | 300.0 | Final de ronda | si no ha luchado contra el hÚroe enemigo |  |  |  |  |  | The Hollowed | Legacy | The image depicts a stylized, cartoonish | Generate a 3d cartoon model of my charac | **Art Style**: 3D cartoon like Clash min | Generate a 3d cartoon model of my charac |  |  |  |  | 
+R24: H21 | HARALK | Harlok | 14.0 | Heroe | 20.0 | 280.0 | Despues del combate | Deja 2 acumulaciones de Injury. Injury:  |  |  |  |  |  | Mecha Legion | Legacy | This image showcases a stylized, muscula | Generate a 3d cartoon model of my charac | **Art Style**: 3D cartoon like Clash min | Generates a 3D cartoon model of my chara |  |  |  |  | 
+R25: H22 | Stinky TD | Skunky VK | 15.0 | Heroe | 20.0 | 300.0 | Final de ronda | inflige da±o (acumulativo hasta 20) a la |  |  |  |  |  | Val Kyn | Legacy | The image features a stylized, cartoonis | Generate a 3d cartoon model of my charac | **Art Style**: 3D cartoon like Clash min | Generate a 3d cartoon model of my charac |  |  |  |  | 
+R26: H23 | Wakan Doomed | Wakkani TH | 15.0 | Heroe | 20.0 | 300.0 | Inicio de ronda | inflige 10 de da±o a todas las tropas en |  |  |  |  |  | The Hollowed | Legacy | The image shows a fantasy-themed charact | Generate a 3d cartoon model of my charac | **Art Style**: 3D cartoon like Clash min | Generate a 3d cartoon model of my charac |  |  |  |  | 
+R27: T1 | AVERY | Avaris | 1.0 | Tropa | 60.0 | 20.0 | Inicio de ronda |  |  |  |  |  |  | Mecha Legion | Standard | The image shows a stylized, 3D character | Generate a 3d cartoon model of my charac | **Art Style**: 3D cartoon like Clash min | Generate a 3d cartoon model of my charac |  |  |  |  | 
+R28: T2 | GLOB | Gluben | 1.0 | Tropa | 50.0 | 40.0 |  |  |  |  |  |  |  | Mecha Legion | Standard | The image features a stylized, 3D charac | Generate a 3d cartoon model of my charac | **Art Style**: 3D cartoon like Clash min | Generate a 3d cartoon model of my charac |  |  |  |  | 
+R29: T3 | JACKIE | Jocka | 1.0 | Tropa | 20.0 | 120.0 |  |  |  |  |  |  |  | Val Kyn | Standard | The image features a stylized, 3D charac | Generate a 3d cartoon model of my charac | **Art Style**: 3D cartoon like Clash min | Generate a 3d cartoon model of my charac |  |  |  |  | 
+R30: T4 | MURBI | Muzly | 1.0 | Tropa | 30.0 | 80.0 |  |  |  |  |  |  |  | Wild Root | Standard | The image features a stylized, 3D charac | Generate a 3d cartoon model of my charac | **Art Style**: 3D cartoon like Clash min | Generate a 3d cartoon model of my charac |  |  |  |  | 
+R31: T5 | VICENT | Vinzent | 1.0 | Tropa | 40.0 | 50.0 |  |  |  |  |  |  |  | Iron Order | Standard | The image displays a stylized, 3D charac | Generate a 3d cartoon model of my charac | **Art Style**: 3D cartoon like Clash min | Generates a 3D cartoon model of my chara |  |  |  |  | 
+R32: T6 | WYN | Winy | 1.0 | Tropa | 10.0 | 170.0 |  |  |  |  |  |  |  | Wild Root | Standard | The image features a stylized, 3D charac | Generate a 3d cartoon model of my charac | **Art Style**: 3D cartoon like Clash min | Generate a 3d cartoon model of my charac |  |  |  |  | 
+R33: T7 | BONNIE | Bonix | 1.0 | Tropa | 20.0 | 60.0 | Inicio de ronda | Mientras Bonnie este en la arena, todas  |  |  |  |  |  | Val Kyn | Standard | The image features a stylized, 3D charac | Generate a 3d cartoon model of my charac | **Art Style**: 3D cartoon like Clash min | Generate a 3d cartoon model of my charac |  |  |  |  | 
+R34: T8 | CLAUDINE | Clodyne | 1.0 | Tropa | 20.0 | 50.0 | Antes del combate | se protege con + 20 escudo. |  |  |  |  |  | Val Kyn | Standard | The image is a close-up, stylized 3D por | Generate a 3d cartoon model of my charac | **Art Style**: 3D cartoon like Clash min | Generate a 3d cartoon model of my charac |  |  |  |  | 
+R35: T9 | Dynamy | Dynax | 1.0 | Tropa | 40.0 | 40.0 | Despues del combate | gana +10 de ataque cada vez que ataca al |  |  |  |  |  | Iron Order | Standard | A low-poly 3D character model of a stout | Generate a 3d cartoon model of my charac | **Art Style**: 3D cartoon like Clash min | Generate a 3d cartoon model of my charac |  |  |  |  | 
+R36: T10 | FLITUS | Feliux | 1.0 | Tropa | 20.0 | 50.0 | Al entrar | da +20 ATK al hÚroe aliado hasta el fina |  |  |  |  |  | Wild Root | Standard | The image shows a small, stylized, and c | Generate a 3d cartoon model of my charac | **Art Style**: 3D cartoon like Clash min | Generate a 3d cartoon model of my charac |  |  |  |  | 
+R37: T11 | IVUR VG | Yvor | 1.0 | Tropa | 20.0 | 40.0 | Al cambiar | gana +20 ATK + 20 HP hasta el final de r |  |  |  |  |  | Val Kyn | Standard | The image shows a small, stylized, and s | Generate a 3d cartoon model of my charac | **Art Style**: 3D cartoon like Clash min | Generate a 3d cartoon model of my charac |  |  |  |  | 
+R38: T12 | Liam | Luyn | 1.0 | Tropa | 10.0 | 80.0 | Al cambiar | gana +30 de ataque hasta el final de la  |  |  |  |  |  | Val Kyn | Standard | A low-poly 3D character model of a young | Generate a 3d cartoon model of my charac | **Art Style**: 3D cartoon like Clash min | Generate a 3d cartoon model of my charac |  |  |  |  | 
+R39: T13 | LILY | Linya | 1.0 | Tropa | 10.0 | 90.0 | Inicio de ronda | hace 10 DMG a la tropa enemiga mas fuert |  |  |  |  |  | Val Kyn | Standard | The image shows a stylized, 3D character | Generate a 3d cartoon model of my charac | **Art Style**: 3D cartoon like Clash min | Generate a 3d cartoon model of my charac |  |  |  |  | 
+R40: T14 | SCALDRAX | Skaldor | 1.0 | Tropa | 10.0 | 80.0 | En combate | si Scaldrax mata a la tropa enemiga y so |  |  |  |  |  | Mecha Legion | Standard | The image shows a small, stylized, and s | Generate a 3d cartoon model of my charac | **Art Style**: 3D cartoon like Clash min | Generate a 3d cartoon model of my charac |  |  |  |  | 
+R41: T15 | SVEN | Venz | 1.0 | Tropa | 20.0 | 50.0 | En combate | Si hay tres o mas tropas (enemigas o ali | funciona bien pero deberia activarse ant |  |  |  |  | Iron Order | Standard | The image shows a stylized, cartoonish m | Generate a 3d cartoon model of my charac | **Art Style**: 3D cartoon like Clash min | Generate a 3d cartoon model of my charac |  |  |  |  | 
+R42: T16 | TWEEKS | Tweax | 1.0 | Tropa | 0.0 | 60.0 | Inicio de ronda | Gana +30 atk cada vez que una tropa alia | funciona pero no se activa al inicio de  |  |  |  |  | Mecha Legion | Standard | The image features a stylized, 3D charac | Generate a 3d cartoon model of my charac | **Art Style**: 3D cartoon like Clash min | Generate a 3d cartoon model of my charac |  |  |  |  | 
+R43: T17 | SOPHIE | Saffix | 2.0 | Tropa | 20.0 | 50.0 | Antes del combate | protege a las tropas aliadas adyacentes  |  |  |  |  |  | Val Kyn | Standard | The image shows a stylized, 3D character | Generate a 3d cartoon model of my charac | **Art Style**: 3D cartoon like Clash min | Generates a 3D cartoon model of my chara |  |  |  |  | 
+R44: T18 | SHYOR | Shyre | 2.0 | Tropa | 0.0 | 70.0 | Antes del combate | protege a las tropas aliadas adyacentes  |  |  |  |  |  | Wild Root | Standard | The image features a stylized, 3D charac | Generate a 3d cartoon model of my charac | **Art Style**: 3D cartoon like Clash min | Generates a 3D cartoon model of my chara |  |  |  |  | 
+R45: T19 | NEYON UR | Nayis | 2.0 | Tropa | 0.0 | 70.0 | Al morir | da +10 ATK -20 HP al hÚroe aliado. |  |  |  |  |  | The Hollowed | Standard | The image shows a small, stylized, and s | Generate a 3d cartoon model of my charac | **Art Style**: 3D cartoon like Clash min | Generate a 3d cartoon model of my charac |  |  |  |  | 
+R46: T20 | GRANTMOR | Gramorth | 2.0 | Tropa | 10.0 | 60.0 | Antes del combate | se protege con + 30 escudo. |  |  |  |  |  | Wild Root | Standard | The image features a stylized, 3D charac | Generate a 3d cartoon model of my charac | **Art Style**: 3D cartoon like Clash min | Generate a 3d cartoon model of my charac |  |  |  |  | 
+R47: T21 | FRIDA | Freya | 3.0 | Tropa | 10.0 | 40.0 | Al entrar | hace +30 DMG a la tropa de la lÝnea mas  |  |  |  |  |  | Val Kyn | Standard | The image shows a small, stylized female | Generate a 3d cartoon model of my charac | **Art Style**: 3D cartoon like Clash min | Generate a 3d cartoon model of my charac |  |  |  |  | 
+R48: T22 | HIKA | Hiraki | 3.0 | Tropa | 10.0 | 50.0 | Inicio de ronda | hace 30 DMG a la tropa enemiga en la mis |  |  |  |  |  | Val Kyn | Standard | The image shows a fierce, female charact | Generate a 3d cartoon model of my charac | **Art Style**: 3D cartoon like Clash min | Generates a 3D cartoon model of my chara |  |  |  |  | 
+R49: T23 | MONJ | Mank | 3.0 | Tropa | 0.0 | 80.0 | Cada vez que recibe da±o | refleja +30 DMG |  |  |  |  |  | Mecha Legion | Standard | The image displays a stylized, 3D charac | Generate a 3d cartoon model of my charac | **Art Style**: 3D cartoon like Clash min | Generates a 3D cartoon model of my chara |  |  |  |  | 
+R50: T24 | RAGOR | Ragnax | 3.0 | Tropa | 10.0 | 60.0 | Cada vez que recibe da±o | Cada vez que recibe da±o gana + 20 atk |  |  |  |  |  | Wild Root | Standard | The image displays a stylized, 3D charac | Generate a 3d cartoon model of my charac | **Art Style**: 3D cartoon like Clash min | Generate a 3d cartoon model of my charac |  |  |  |  | 
+R51: T25 | Amber | Ambarix | 4.0 | Tropa | 30.0 | 50.0 | Antes del combate | se protege con 10 de escudo. |  |  |  |  |  | Val Kyn | Advanced | A low-poly 3D character model of a femal | Generate a 3d cartoon model of my charac | **Art Style**: 3D cartoon like Clash min | Generate a 3d cartoon model of my charac |  |  |  |  | 
+R52: T26 | IVUR VC | Yvor WR | 4.0 | Tropa | 20.0 | 50.0 | Al cambiar | inflinge 30 DMG al hÚroe enemigo. |  |  |  |  |  | Wild Root | Advanced | The image shows a small, stylized, and s | Generate a 3d cartoon model of my charac | **Art Style**: 3D cartoon like Clash min | Generate a 3d cartoon model of my charac |  |  |  |  | 
+R53: T27 | NEYON VC | Nayis IO | 4.0 | Tropa | 20.0 | 50.0 | Al morir | Explota y hace +30 DMG al enemigo de en  |  |  |  |  |  | Iron Order | Advanced | The image shows a small, stylized, and p | Generate a 3d cartoon model of my charac | **Art Style**: 3D cartoon like Clash min | Generate a 3d cartoon model of my charac |  |  |  |  | 
+R54: T28 | Vunaka | Vulkana | 4.0 | Tropa | 30.0 | 50.0 | Cada vez que recibe da±o | refleja +10 de da±o. | solo refleja la primera ronda cuando ent |  |  |  |  | Val Kyn | Advanced | A low-poly 3D character model of a small | Generate a 3d cartoon model of my charac | **Art Style**: 3D cartoon like Clash min | Generates a 3D cartoon model of my chara |  |  |  |  | 
+R55: T29 | Tasha | Tisho | 4.0 | Tropa | 20.0 | 100.0 | Despues del combate | si golpea al hÚroe enemigo, inflige 10 d | solo inflige da±o al heroe la primera ve |  |  |  |  | Mecha Legion | Advanced | A low-poly 3D character model of a misch | Generate a 3d cartoon model of my charac | **Art Style**: 3D cartoon like Clash min | Generate a 3d cartoon model of my charac |  |  |  |  | 
+R56: T30 | GRIBER | Groover | 4.0 | Tropa | 10.0 | 30.0 | Antes del combate
+Inicio de ronda | hace +30 DMG a su enemigo.
+inflige +20 d | se esta evaluando bien que al inicio de  |  |  |  |  | Iron Order | Advanced | The image displays a stylized, 3D charac | Generate a 3d cartoon model of my charac | **Art Style**: 3D cartoon like Clash min | Generate a 3d cartoon model of my charac |  |  |  |  | 
+R57: T31 | FLITUS VC | Feliux TH | 5.0 | Tropa | 0.0 | 10.0 | Al entrar | inflinge 40 DMG al hÚroe enemigo. |  |  |  |  |  | The Hollowed | Advanced | The image shows a small, stylized, and c | Generate a 3d cartoon model of my charac | **Art Style**: 3D cartoon like Clash min | Generate a 3d cartoon model of my charac |  |  |  |  | 
+R58: T32 | Deshawn | Dishon | 5.0 | Tropa | 20.0 | 90.0 | Inicio de ronda | si hay 2 o mßs tropas aliadas en la aren | solo se esta activando en la primera ron |  |  |  |  | Iron Order | Advanced | A low-poly 3D character model of a burly | Generate a 3d cartoon model of my charac | **Art Style**: 3D cartoon like Clash min | Generates a cartoonish 3D character mode |  |  |  |  | 
+R59: T33 | CHOMPER | Musher | 5.0 | Tropa | 10.0 | 70.0 | Al morir | Chomper hace +20dmg a todos los enemigos |  |  |  |  |  | Val Kyn | Advanced | The image displays a stylized, 3D charac | Generate a 3d cartoon model of my charac | **Art Style**: 3D cartoon like Clash min | Generate a 3d cartoon model of my charac |  |  |  |  | 
+R60: T34 | SKIVER | Ravyer | 5.0 | Tropa | 20.0 | 80.0 | Inicio de ronda | si hay 2 tropas aliadas mas en la arena, |  |  |  |  |  | Mecha Legion | Advanced | The image shows a stylized, anthropomorp | Generate a 3d cartoon model of my charac | **Art Style**: 3D cartoon like Clash min | Generates a 3D cartoon model of my chara |  |  |  |  | 
+R61: T35 | THRAGOS | TRAGOR | 5.0 | Tropa | 10.0 | 80.0 | Despues del combate | si golpea al hÚroe enemigo, inflinge 30  |  |  |  |  |  | The Hollowed | Advanced | The image shows a menacing and muscular  | Generate a 3d cartoon model of my charac | **Art Style**: 3D cartoon like Clash min | Generate a 3d cartoon model of my charac |  |  |  |  | 
+R62: T36 | SHAMEERA | Shimpy | 5.0 | Tropa | 10.0 | 80.0 | Final de ronda | cura + 30HP a la tropa aliada mas da±ada |  |  |  |  |  | Wild Root | Advanced | this character is a vibrant green, styli | Generate a 3d cartoon model of my charac | **Art Style**: 3D cartoon like Clash min | Generates a 3D cartoon model of my chara |  |  |  |  | 
+R63: T37 | JEN | Jacksy | 6.0 | Tropa | 20.0 | 80.0 | Final de ronda | cura +20hp a la tropa aliada mas da±ada  |  |  |  |  |  | The Hollowed | Advanced | Generates a 3D cartoon model of my chara | Generate a 3d cartoon model of my charac | **Art Style**: 3D cartoon like Clash min | Generates a 3D cartoon model of my chara |  |  |  |  | 
+R64: T38 | HUK | Honk | 6.0 | Tropa | 20.0 | 90.0 | Al entrar | hace 20 dmg a la tropa de la lÝnea mas l |  |  |  |  |  | Iron Order | Advanced | The image features a stylized, 3D charac | Generate a 3d cartoon model of my charac | **Art Style**: 3D cartoon like Clash min | Generate a 3d cartoon model of my charac |  |  |  |  | 
+R65: T39 | Brungilda | Broxilia | 6.0 | Tropa | 10.0 | 70.0 | En combate | inflige 10 de da±o extra a las tropas en |  |  |  |  |  | Val Kyn | Advanced | A low-poly 3D character model of a stron | Generate a 3d cartoon model of my charac | **Art Style**: 3D cartoon like Clash min | Generate a 3d cartoon model of my charac |  |  |  |  | 
+R66: T40 | DROGDOR VC | Drakkos | 6.0 | Tropa | 30.0 | 60.0 | Despues del combate | si golpea al hÚroe enemigo, inflinge 20  |  |  |  |  |  | The Hollowed | Advanced | The image shows a small, stylized, and p | Generate a 3d cartoon model of my charac | **Art Style**: 3D cartoon like Clash min | Generates a 3D cartoon model of my chara |  |  |  |  | 
+R67: T41 | GRETA | Grethax | 6.0 | Tropa | 10.0 | 40.0 | Cuando muere una tropa | (enemiga o aliada), Greta ganara +10ATK  |  |  |  |  |  | Val Kyn | Advanced | The image shows a mischievous and aggres | Generate a 3d cartoon model of my charac | **Art Style**: 3D cartoon like Clash min | Generate a 3d cartoon model of my charac |  |  |  |  | 
+R68: T42 | KOTTON | Kanote | 6.0 | Tropa | 20.0 | 70.0 | Despues del combate | hace 10 dmg a todas las tropas enemigas  |  |  |  |  |  | Wild Root | Advanced | The image displays a stylized, 3D charac | Generate a 3d cartoon model of my charac | **Art Style**: 3D cartoon like Clash min | Generate a 3d cartoon model of my charac |  |  |  |  | 
+R69: T43 | WILLIAM | Wilack | 7.0 | Tropa | 20.0 | 50.0 | Antes del combate | si no hay tropas aliadas en la arena, ga |  |  |  |  |  | Mecha Legion | Advanced | The image features a stylized, 3D charac | Generate a 3d cartoon model of my charac | **Art Style**: 3D cartoon like Clash min | Generate a 3d cartoon model of my charac |  |  |  |  | 
+R70: T44 | SGRAG | Drisax | 7.0 | Tropa | 30.0 | 60.0 | En combate | si Sgrag mata a la tropa enemiga y sobre |  |  |  |  |  | Mecha Legion | Advanced | The image features a stylized, 3D charac | Generate a 3d cartoon model of my charac | **Art Style**: 3D cartoon like Clash min | Generate a 3d cartoon model of my charac |  |  |  |  | 
+R71: T45 | GyzorBots | Gyxorkas | 7.0 | Tropa | 10.0 | 70.0 | Inicio de ronda | si hay 2 o mßs tropas aliadas en la aren |  |  |  |  |  | Mecha Legion | Advanced | A low-poly 3D image shows three identica | Generate a 3d cartoon model of my charac | **Art Style**: 3D cartoon like Clash min | Generate a 3d cartoon model of my charac |  |  |  |  | 
+R72: T46 | FERGOR | WRagoz | 7.0 | Tropa | 20.0 | 30.0 | Inicio de ronda | hace +30DMG al hÚroe enemigo. |  |  |  |  |  | The Hollowed | Advanced | The image shows a stylized, 3D character | Generate a 3d cartoon model of my charac | **Art Style**: 3D cartoon like Clash min | Generate a 3d cartoon model of my charac |  |  |  |  | 
+R73: T47 | SHAWMIT | Shamix | 7.0 | Tropa | 0.0 | 40.0 | Al entrar | hace +40 dmg a la tropa en la lÝnea mas  |  |  |  |  |  | The Hollowed | Advanced | The image displays a stylized, 3D charac | Generate a 3d cartoon model of my charac | **Art Style**: 3D cartoon like Clash min | Generates a 3D cartoon model of my chara |  |  |  |  | 
+R74: T48 | DROGDOR JK | Drakkos TH | 8.0 | Tropa | 30.0 | 60.0 | Antes del combate | si el enemigo tiene un efecto negativo,  |  |  |  |  |  | The Hollowed | Elite | The image shows a small, stylized, and p | Generate a 3d cartoon model of my charac | **Art Style**: 3D cartoon like Clash min | Generate a 3d cartoon model of my charac |  |  |  |  | 
+R75: T49 | Kenbari | Kinbaris | 8.0 | Tropa | 30.0 | 50.0 | En combate | deja 1 marca de cazador. |  |  |  |  |  | Val Kyn | Elite | A low-poly 3D character model of a small | Generate a 3d cartoon model of my charac | **Art Style**: 3D cartoon like Clash min | Generate a 3d cartoon model of my charac |  |  |  |  | 
+R76: T50 | MAHOMOT | Mamuth | 8.0 | Tropa | 10.0 | 80.0 | Despues del combate | si el enemigo tiene un efecto negativo,  |  |  |  |  |  | Mecha Legion | Elite | The image shows a small, stylized, and s | Generate a 3d cartoon model of my charac | **Art Style**: 3D cartoon like Clash min | Generate a 3d cartoon model of my charac |  |  |  |  | 
+R77: T51 | SIRO | Pirox | 8.0 | Tropa | 20.0 | 80.0 | En combate | Cada vez que ataca la tropa enemiga reci |  | hunter mark |  |  |  | Iron Order | Elite | The image features a stylized, 3D charac | Generate a 3d cartoon model of my charac | **Art Style**: 3D cartoon like Clash min | Generate a 3d cartoon model of my charac |  |  |  |  | 
+R78: T52 | Ulgar | Junglyr | 8.0 | Tropa | 20.0 | 80.0 | Antes del combate | si el enemigo tiene un efecto negativo,  |  |  |  |  |  | Mecha Legion | Elite | A low-poly 3D character model of a fears | Generate a 3d cartoon model of my charac | **Art Style**: 3D cartoon like Clash min | Generate a 3d cartoon model of my charac |  |  |  |  | 
+R79: T53 | Velkris | Valkor | 8.0 | Tropa | 10.0 | 50.0 | Final de ronda | inflige +30 de da±o a la tropa con menos |  |  |  |  |  | Wild Root | Elite | The image shows a stylized, 3D character | Generate a 3d cartoon model of my charac | **Art Style**: 3D cartoon like Clash min | Generate a 3d cartoon model of my charac |  |  |  |  | 
+R80: T54 | SPIKE | Spykus | 9.0 | Tropa | 20.0 | 50.0 | Cuando muere una tropa | gana + 30atk hasta el final del turno |  |  |  |  |  | Wild Root | Elite | The image displays a stylized, 3D charac | Generate a 3d cartoon model of my charac | **Art Style**: 3D cartoon like Clash min | Generate a 3d cartoon model of my charac |  |  |  |  | 
+R81: T55 | LUMINA | Liumis | 9.0 | Tropa | 0.0 | 80.0 | Final de ronda | cura +30 HP al hÚroe aliado. |  |  |  |  |  | Val Kyn | Elite | This character is a charming, stylized f | Generate a 3d cartoon model of my charac | **Art Style**: 3D cartoon like Clash min | Generate a 3d cartoon model of my charac |  |  |  |  | 
+R82: T56 | CEDRICK | Kendrix | 9.0 | Tropa | 10.0 | 90.0 | Final de ronda | Cura +20 HP al hÚroe aliado. |  |  |  |  |  | Iron Order | Elite | This character is a stylized male figure | Generate a 3d cartoon model of my charac | **Art Style**: 3D cartoon like Clash min | Generates a 3D cartoon model of my chara |  |  |  |  | 
+R83: T57 | Makaru | Mekanu | 9.0 | Tropa | 20.0 | 100.0 | Final de ronda | cura +10 de vida a la tropa aliada mßs h |  |  |  |  |  | Mecha Legion | Elite | This character is a vibrant and menacing | Generate a 3d cartoon model of my charac | **Art Style**: 3D cartoon like Clash min | Generate a 3d cartoon model of my charac |  |  |  |  | 
+...(more)
+
+===== SHEET: visual (10 rows x 7 cols) =====
+R1: GLOB |  | Gluben |  |  |  | 
+R3: ORIGINAL |  | NUEVO |  | T-POSE | Habilidad | Cuando
+R4:  |  |  |  |  | 40 | 50
+R6: TIPO |  | Gluben |  |  |  | 
+R8: RAREZA |  |  |  |  |  | 
+R10: FACCION |  |  |  |  |  | 
+
+===== SHEET: CAMINO DEL REY (121 rows x 6 cols) =====
+R1: NIVEL | BONIFICACION | ORO | GEMAS | FRAGMENTOS | COFRES
+R2: 1.0 |  | 100.0 |  | 5.0 | 
+R3: 2.0 |  | 100.0 |  | 5.0 | 
+R4: 3.0 |  | 100.0 |  | 5.0 | 
+R5: 4.0 |  | 100.0 |  | 5.0 | 
+R6: 5.0 |  | 100.0 |  | 5.0 | 
+R7: 6.0 |  | 100.0 |  | 5.0 | 
+R8: 7.0 |  | 100.0 |  | 5.0 | 
+R9: 8.0 |  | 100.0 |  | 5.0 | 
+R10: 9.0 |  | 100.0 |  | 5.0 | 
+R11: 10.0 |  | 200.0 | 5.0 | 10.0 | 
+R12: 11.0 |  | 200.0 | 5.0 | 10.0 | 
+R13: 12.0 |  | 200.0 | 5.0 | 10.0 | 
+R14: 13.0 |  | 200.0 | 5.0 | 10.0 | 
+R15: 14.0 |  | 200.0 | 5.0 | 10.0 | 
+R16: 15.0 | eventos semanales | 200.0 | 5.0 | 10.0 | 
+R17: 16.0 |  | 200.0 | 5.0 | 10.0 | 
+R18: 17.0 |  | 200.0 | 5.0 | 10.0 | 
+R19: 18.0 |  | 200.0 | 5.0 | 10.0 | 
+R20: 19.0 |  | 200.0 | 5.0 | 10.0 | 
+R21: 20.0 | (+1) slot mazo | 400.0 | 5.0 | 20.0 | 
+R22: 21.0 |  | 400.0 | 5.0 | 20.0 | 
+R23: 22.0 |  | 400.0 | 5.0 | 20.0 | 
+R24: 23.0 |  | 400.0 | 5.0 | 20.0 | 
+R25: 24.0 |  | 400.0 | 5.0 | 20.0 | 
+R26: 25.0 |  | 400.0 | 5.0 | 20.0 | 
+R27: 26.0 |  | 400.0 | 5.0 | 20.0 | 
+R28: 27.0 |  | 400.0 | 5.0 | 20.0 | 
+R29: 28.0 |  | 400.0 | 5.0 | 20.0 | 
+R30: 29.0 |  | 400.0 | 5.0 | 20.0 | 
+R31: 30.0 | ladder bonus +10% | 800.0 | 10.0 | 40.0 | 
+R32: 31.0 |  | 800.0 | 10.0 | 40.0 | 
+R33: 32.0 |  | 800.0 | 10.0 | 40.0 | 
+R34: 33.0 |  | 800.0 | 10.0 | 40.0 | 
+R35: 34.0 |  | 800.0 | 10.0 | 40.0 | 
+R36: 35.0 |  | 800.0 | 10.0 | 40.0 | 
+R37: 36.0 |  | 800.0 | 10.0 | 40.0 | 
+R38: 37.0 |  | 800.0 | 10.0 | 40.0 | 
+R39: 38.0 |  | 800.0 | 10.0 | 40.0 | 
+R40: 39.0 |  | 800.0 | 10.0 | 40.0 | 
+R41: 40.0 | (+1) slot mazo | 1500.0 | 10.0 | 75.0 | 
+R42: 41.0 |  | 1500.0 | 10.0 | 75.0 | 
+R43: 42.0 |  | 1500.0 | 10.0 | 75.0 | 
+R44: 43.0 |  | 1500.0 | 10.0 | 75.0 | 
+R45: 44.0 |  | 1500.0 | 10.0 | 75.0 | 
+R46: 45.0 |  | 1500.0 | 10.0 | 75.0 | 
+R47: 46.0 |  | 1500.0 | 10.0 | 75.0 | 
+R48: 47.0 |  | 1500.0 | 10.0 | 75.0 | 
+R49: 48.0 |  | 1500.0 | 10.0 | 75.0 | 
+R50: 49.0 |  | 1500.0 | 10.0 | 75.0 | 
+R51: 50.0 | ladder bonus +10% | 2500.0 | 20.0 | 125.0 | 
+R52: 51.0 |  | 2500.0 | 20.0 | 125.0 | 
+R53: 52.0 |  | 2500.0 | 20.0 | 125.0 | 
+R54: 53.0 |  | 2500.0 | 20.0 | 125.0 | 
+R55: 54.0 |  | 2500.0 | 20.0 | 125.0 | 
+R56: 55.0 |  | 2500.0 | 20.0 | 125.0 | 
+R57: 56.0 |  | 2500.0 | 20.0 | 125.0 | 
+R58: 57.0 |  | 2500.0 | 20.0 | 125.0 | 
+R59: 58.0 |  | 2500.0 | 20.0 | 125.0 | 
+R60: 59.0 |  | 2500.0 | 20.0 | 125.0 | 
+R61: 60.0 | (+1) slot mazo | 4000.0 | 20.0 | 200.0 | 
+R62: 61.0 | torneo exclusivo | 4000.0 | 20.0 | 200.0 | 
+R63: 62.0 |  | 4000.0 | 20.0 | 200.0 | 
+R64: 63.0 |  | 4000.0 | 20.0 | 200.0 | 
+R65: 64.0 |  | 4000.0 | 20.0 | 200.0 | 
+R66: 65.0 |  | 4000.0 | 20.0 | 200.0 | 
+R67: 66.0 |  | 4000.0 | 20.0 | 200.0 | 
+R68: 67.0 |  | 4000.0 | 20.0 | 200.0 | 
+R69: 68.0 |  | 4000.0 | 20.0 | 200.0 | 
+R70: 69.0 |  | 4000.0 | 20.0 | 200.0 | 
+R71: 70.0 | ladder bonus +10% | 6000.0 | 30.0 | 300.0 | 
+R72: 71.0 |  | 6000.0 | 30.0 | 300.0 | 
+R73: 72.0 |  | 6000.0 | 30.0 | 300.0 | 
+R74: 73.0 |  | 6000.0 | 30.0 | 300.0 | 
+R75: 74.0 |  | 6000.0 | 30.0 | 300.0 | 
+R76: 75.0 |  | 6000.0 | 30.0 | 300.0 | 
+R77: 76.0 |  | 6000.0 | 30.0 | 300.0 | 
+R78: 77.0 |  | 6000.0 | 30.0 | 300.0 | 
+R79: 78.0 |  | 6000.0 | 30.0 | 300.0 | 
+R80: 79.0 |  | 6000.0 | 30.0 | 300.0 | 
+R81: 80.0 | (+1) slot mazo | 9000.0 | 30.0 | 450.0 | 
+...(more)
+
+===== SHEET: CAMINO ARENAS (1001 rows x 17 cols) =====
+R1:  |  |  |  |  |  |  |  |  | CARTAS COMUNES |  | CARTAS RARAS |  | CARTAS EPICAS |  | CARTAS LEGENDARIAS | 
+R2: ARENA | COPAS | ORO | GEMAS | PACK COMUN | PACK RARO | PACK EPICO | PACK LEGENDARIO | FRAGS | HEROES | TROPAS | HEROES | TROPAS | HEROES | TROPAS | HEROES | TROPAS
+R3: 1.0 | 50.0 | 50.0 |  |  |  |  |  |  | 4.0 | 16.0 |  |  |  |  |  | 
+R4: 1.0 | 100.0 |  |  | 1.0 |  |  |  |  |  |  |  |  |  |  |  | 
+R5: 1.0 | 150.0 |  |  |  |  |  |  | 20.0 |  |  |  |  |  |  |  | 
+R6: 1.0 | 200.0 | 100.0 |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+R7: 1.0 | 250.0 |  |  | 2.0 |  |  |  |  |  |  |  |  |  |  |  | 
+R8: 1.0 | 300.0 |  | 5.0 |  |  |  |  |  |  |  |  |  |  |  |  | 
+R9: 2.0 | 350.0 | 200.0 |  |  |  |  |  |  | 1.0 | 4.0 |  |  |  |  |  | 
+R10: 2.0 | 400.0 |  |  | 2.0 |  |  |  |  |  |  |  |  |  |  |  | 
+R11: 2.0 | 450.0 |  |  |  |  |  |  | 50.0 |  |  |  |  |  |  |  | 
+R12: 2.0 | 500.0 |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+R13: 2.0 | 550.0 |  |  |  | 1.0 |  |  |  |  |  |  |  |  |  |  | 
+R14: 2.0 | 600.0 |  | 5.0 |  |  |  |  |  |  |  |  |  |  |  |  | 
+R15: 3.0 | 650.0 | 300.0 |  |  |  |  |  |  | 1.0 | 4.0 |  |  |  |  |  | 
+R16: 3.0 | 700.0 |  |  | 2.0 |  |  |  |  |  |  |  |  |  |  |  | 
+R17: 3.0 | 750.0 |  |  |  |  |  |  | 100.0 |  |  |  |  |  |  |  | 
+R18: 3.0 | 800.0 |  |  | 5.0 |  |  |  |  |  |  |  |  |  |  |  | 
+R19: 3.0 | 850.0 |  |  |  | 2.0 |  |  |  |  |  |  |  |  |  |  | 
+R20: 3.0 | 900.0 |  | 5.0 |  |  |  |  |  |  |  |  |  |  |  |  | 
+R21: 4.0 | 950.0 | 500.0 |  |  |  |  |  |  |  |  | 1.0 | 6.0 |  |  |  | 
+R22: 4.0 | 1000.0 |  |  |  | 2.0 |  |  |  |  |  |  |  |  |  |  | 
+R23: 4.0 | 1050.0 |  |  |  |  |  |  | 200.0 |  |  |  |  |  |  |  | 
+R24: 4.0 | 1100.0 |  |  |  | 4.0 |  |  |  |  |  |  |  |  |  |  | 
+R25: 4.0 | 1150.0 |  |  |  |  | 1.0 |  |  |  |  |  |  |  |  |  | 
+R26: 4.0 | 1200.0 |  | 5.0 |  |  |  |  |  |  |  |  |  |  |  |  | 
+R27: 5.0 | 1250.0 | 800.0 |  |  |  |  |  |  |  |  | 1.0 | 6.0 |  |  |  | 
+R28: 5.0 | 1300.0 |  |  | 20.0 |  |  |  |  |  |  |  |  |  |  |  | 
+R29: 5.0 | 1350.0 |  |  |  |  |  |  | 300.0 |  |  |  |  |  |  |  | 
+R30: 5.0 | 1400.0 |  |  |  |  | 2.0 |  |  |  |  |  |  |  |  |  | 
+R31: 5.0 | 1450.0 |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+R32: 5.0 | 1500.0 |  | 5.0 |  |  |  |  |  |  |  |  |  |  |  |  | 
+R33: 6.0 | 1550.0 | 1000.0 |  |  |  |  |  |  |  |  | 1.0 | 6.0 |  |  |  | 
+R34: 6.0 | 1600.0 |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+R35: 6.0 | 1650.0 |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+R36: 6.0 | 1700.0 |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+R37: 6.0 | 1750.0 |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+R38: 6.0 | 1800.0 |  | 10.0 |  |  |  |  |  |  |  |  |  |  |  |  | 
+R39: 7.0 | 1850.0 | 1500.0 |  |  |  |  |  |  |  |  | 2.0 | 5.0 |  |  |  | 
+R40: 7.0 | 1900.0 |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+R41: 7.0 | 1950.0 |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+R42: 7.0 | 2000.0 |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+R43: 7.0 | 2050.0 |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+R44: 7.0 | 2100.0 |  | 10.0 |  |  |  |  |  |  |  |  |  |  |  |  | 
+R45: 8.0 | 2150.0 | 2000.0 |  |  |  |  |  |  |  |  |  |  | 1.0 | 6.0 |  | 
+R46: 8.0 | 2200.0 |  |  |  |  |  |  |  | 1.0 |  |  |  |  |  |  | 
+R47: 8.0 | 2250.0 |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+R48: 8.0 | 2300.0 |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+R49: 8.0 | 2350.0 |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+R50: 8.0 | 2400.0 |  | 10.0 |  |  |  |  |  |  |  |  |  |  |  |  | 
+R51: 9.0 | 2450.0 | 3000.0 |  |  |  |  |  |  |  |  |  |  | 1.0 | 7.0 |  | 
+R52: 9.0 | 2500.0 |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+R53: 9.0 | 2550.0 |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+R54: 9.0 | 2600.0 |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+R55: 9.0 | 2650.0 |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+R56: 9.0 | 2700.0 |  | 10.0 |  |  |  |  |  |  |  |  |  |  |  |  | 
+R57: 10.0 | 2750.0 | 5000.0 |  |  |  |  |  |  |  |  |  |  | 1.0 | 8.0 |  | 
+R58: 10.0 | 2800.0 |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+R59: 10.0 | 2850.0 |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+R60: 10.0 | 2900.0 |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+R61: 10.0 | 2950.0 |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+R62: 10.0 | 3000.0 |  | 10.0 |  |  |  |  |  |  |  |  |  |  |  |  | 
+R63: 11.0 | 3050.0 | 7000.0 |  |  |  |  |  |  |  |  |  |  | 2.0 | 8.0 |  | 
+R64: 11.0 | 3100.0 |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+R65: 11.0 | 3150.0 |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+R66: 11.0 | 3200.0 |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+R67: 11.0 | 3250.0 |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+R68: 11.0 | 3300.0 |  | 20.0 |  |  |  |  |  |  |  |  |  |  |  |  | 
+R69: 12.0 | 3350.0 | 10000.0 |  |  |  |  |  |  |  |  |  |  |  |  | 1.0 | 3.0
+R70: 12.0 | 3400.0 |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+R71: 12.0 | 3450.0 |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+R72: 12.0 | 3500.0 |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+R73: 12.0 | 3575.0 |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+R74: 12.0 | 3650.0 |  | 20.0 |  |  |  |  |  |  |  |  |  |  |  |  | 
+R75: 13.0 | 3725.0 | 15000.0 |  |  |  |  |  |  |  |  |  |  |  |  | 2.0 | 3.0
+R76: 13.0 | 3800.0 |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+R77: 13.0 | 3875.0 |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+R78: 13.0 | 3950.0 |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+R79: 13.0 | 4025.0 |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+R80: 13.0 | 4100.0 |  | 20.0 |  |  |  |  |  |  |  |  |  |  |  |  | 
+R81: 14.0 | 4175.0 | 20000.0 |  |  |  |  |  |  |  |  |  |  |  |  | 2.0 | 4.0
+...(more)

@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Blitz Legacy — Codex oficial de héroes y tropas del videojuego creado por Andres Otero. Explora estadísticas, facciones y habilidades." />
+  <title>BLITZ LEGACY — Codex Oficial</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700;900&family=Rajdhani:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<canvas id="particles-canvas"></canvas>
+<div class="vignette"></div>
+
+<!-- ===== HEADER ===== -->
+<header class="site-header" id="site-header">
+  <div class="header-inner">
+    <a href="#hero" class="logo-wrap">
+      <img src="assets/logo1.jpeg" alt="Blitz Legacy" class="logo-img" />
+    </a>
+    <nav class="main-nav">
+      <a href="#hero"        class="nav-link" data-section="hero">⚡ INICIO</a>
+      <a href="#lore"        class="nav-link" data-section="lore">📖 LORE</a>
+      <a href="#factions-slider" class="nav-link" data-section="factions-slider">🏹 FACCIONES</a>
+      <a href="#codex"       class="nav-link" data-section="codex">📕 CODEX</a>
+      <a href="#features"    class="nav-link" data-section="features">💎 MECÁNICAS</a>
+      <a href="#about"       class="nav-link" data-section="about">🎮 ACERCA</a>
+    </nav>
+    <button class="btn-join" id="btn-open-modal">
+      <span>＋</span> AÑADIR PERSONAJE
+    </button>
+  </div>
+  <!-- Zig-zag bottom border -->
+  <div class="header-zigzag"></div>
+</header>
+
+<!-- ===== HERO ===== -->
+<section class="hero-section" id="hero">
+  <div class="hero-bg-wrap">
+    <div class="hero-bg"></div>
+    <div class="hero-gradient"></div>
+  </div>
+
+  <!-- Side character teasers (visible through bg) -->
+  <div class="hero-side-chars left" id="hero-chars-left"></div>
+  <div class="hero-side-chars right" id="hero-chars-right"></div>
+
+  <div class="hero-content">
+    <div class="hero-eyebrow">// BIENVENIDO AL CAMPO DE BATALLA</div>
+    <h1 class="hero-headline">¡BIENVENIDOS,<br>COMBATIENTES!</h1>
+    <div class="hero-logo-big">
+      <img src="assets/logo1.jpeg" alt="Blitz Legacy Logo" class="hero-logo-img" />
+    </div>
+    <p class="hero-tagline">El campo de batalla te espera. Elige tu héroe, forma tu ejército, define tu legado.</p>
+    <div class="hero-counters">
+      <div class="counter-box">
+        <span class="counter-num" id="cnt-heroes">0</span>
+        <span class="counter-label">HÉROES</span>
+      </div>
+      <div class="counter-box">
+        <span class="counter-num" id="cnt-troops">0</span>
+        <span class="counter-label">TROPAS</span>
+      </div>
+      <div class="counter-box">
+        <span class="counter-num">5</span>
+        <span class="counter-label">FACCIONES</span>
+      </div>
+      <div class="counter-box">
+        <span class="counter-num">4</span>
+        <span class="counter-label">RAREZAS</span>
+      </div>
+    </div>
+    <div class="hero-ctas">
+      <a href="#codex" class="btn-primary">EXPLORAR CODEX ⚔</a>
+      <a href="#factions-slider" class="btn-outline">VER FACCIONES 🏹</a>
+    </div>
+  </div>
+  <div class="scroll-hint">▼</div>
+  <div class="section-zigzag bottom"></div>
+</section>
+
+<!-- ===== LORE ===== -->
+<section class="lore-section" id="lore">
+  <div class="lore-inner">
+    <div class="eyebrow-center">// ANTES DEL GRAN CONFLICTO</div>
+    <h2 class="section-title-lore">EL MUNDO DE BLITZ LEGACY</h2>
+    <div class="lore-content">
+      <div class="lore-text">
+        <p>En un mundo donde la magia ancestral choca con la tecnología más brutal, cinco grandes facciones luchan por el dominio. Cada una con sus propios ideales, sus guerreros y sus secretos.</p>
+        <p>La <strong class="acc-iron">Iron Order</strong> mantiene la disciplina con puño de acero. La <strong class="acc-valkyn">Val Kyn</strong> canaliza el poder arcano a través de sus guerreras de élite. El <strong class="acc-wild">Wild Root</strong> protege la naturaleza con ferocidad ancestral. <strong class="acc-holl">The Hollowed</strong> trae oscuridad y muerte sin fin. Y la <strong class="acc-mecha">Mecha Legion</strong> despliega tecnología bélica sin igual.</p>
+        <p>En este codex encontrarás el registro completo de todos los combatientes que dan forma al destino del mundo.</p>
+      </div>
+      <div class="lore-decoration">
+        <div class="lore-deco-orb"></div>
+        <div class="lore-stats-panel">
+          <div class="lsp-item"><span class="lsp-num">5</span><span class="lsp-lab">FACCIONES ACTIVAS</span></div>
+          <div class="lsp-item"><span class="lsp-num">4</span><span class="lsp-lab">NIVELES DE RAREZA</span></div>
+          <div class="lsp-item"><span class="lsp-num">15</span><span class="lsp-lab">ARENAS DE COMBATE</span></div>
+          <div class="lsp-item"><span class="lsp-num">∞</span><span class="lsp-lab">POSIBILIDADES</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="section-zigzag bottom purple"></div>
+</section>
+
+<!-- ===== FACTIONS SLIDER ===== -->
+<section class="factions-slider-section" id="factions-slider">
+  <div class="fs-top-zigzag"></div>
+  <div class="fs-inner">
+    <div class="eyebrow-center">// DESCUBRE LAS ALIANZAS</div>
+    <h2 class="section-title-lore" style="color:#f0c060">FACCIONES DEL MUNDO</h2>
+
+    <div class="fslider-wrap">
+      <button class="fslider-arrow left" id="fslider-prev" aria-label="Anterior">&#8249;</button>
+      <div class="fslider-track" id="fslider-track">
+
+        <!-- Slide 1: Iron Order -->
+        <div class="fslide" data-faction="Iron Order">
+          <div class="fslide-left">
+            <div class="fslide-emblem" style="--fc:#4a90d9">⚙</div>
+            <div class="fslide-discover">DESCUBRE: IRON ORDER</div>
+            <h3 class="fslide-name" style="color:#4a90d9">Iron Order</h3>
+            <p class="fslide-desc">Los caballeros de la Iron Order son la vanguardia de la disciplina y el poder mecánico. Forjados en batalla, su armadura de hierro es tan temida como su voluntad inquebrantable. Con guerreros como Bruk y Nixleon liderando sus filas, ningún enemigo puede resistir su asalto coordinado.</p>
+            <div class="fslide-stats">
+              <div class="fs-stat"><span class="fs-stat-icon">⚔</span><span>Alta sinergia de tropas</span></div>
+              <div class="fs-stat"><span class="fs-stat-icon">🛡</span><span>Defensa superior</span></div>
+              <div class="fs-stat"><span class="fs-stat-icon">⚙</span><span>Bonus de arena</span></div>
+            </div>
+            <a href="#codex" class="fslide-btn" data-goto-faction="Iron Order">VER PERSONAJES →</a>
+          </div>
+          <div class="fslide-right">
+            <div class="fslide-chars-showcase" id="showcase-iron">
+              <!-- populated by JS -->
+            </div>
+          </div>
+        </div>
+
+        <!-- Slide 2: Val Kyn -->
+        <div class="fslide" data-faction="Val Kyn">
+          <div class="fslide-left">
+            <div class="fslide-emblem" style="--fc:#9b59d9">✦</div>
+            <div class="fslide-discover">DESCUBRE: VAL KYN</div>
+            <h3 class="fslide-name" style="color:#9b59d9">Val Kyn</h3>
+            <p class="fslide-desc">Las guerreras arcanas de la Val Kyn son una fuerza de élite imparable. Combinan magia ancestral con habilidades de combate sobrenaturales. Myndra dirige sus legiones con precisión mortal, mientras Vindra encanta a sus enemigos antes de eliminarlos.</p>
+            <div class="fslide-stats">
+              <div class="fs-stat"><span class="fs-stat-icon">✦</span><span>Magia arcana</span></div>
+              <div class="fs-stat"><span class="fs-stat-icon">💫</span><span>Encantamientos</span></div>
+              <div class="fs-stat"><span class="fs-stat-icon">🌀</span><span>Escudos y protección</span></div>
+            </div>
+            <a href="#codex" class="fslide-btn" style="border-color:#9b59d9;color:#9b59d9" data-goto-faction="Val Kyn">VER PERSONAJES →</a>
+          </div>
+          <div class="fslide-right">
+            <div class="fslide-chars-showcase" id="showcase-valkyn">
+            </div>
+          </div>
+        </div>
+
+        <!-- Slide 3: Wild Root -->
+        <div class="fslide" data-faction="Wild Root">
+          <div class="fslide-left">
+            <div class="fslide-emblem" style="--fc:#2db34a">🌿</div>
+            <div class="fslide-discover">DESCUBRE: WILD ROOT</div>
+            <h3 class="fslide-name" style="color:#2db34a">Wild Root</h3>
+            <p class="fslide-desc">Guardianes ancestrales de la naturaleza, los Wild Root son tan salvajes como impredecibles. Sus druidas y bestias se fortalecen en combate, y sus sanadores mantienen a los aliados en pie cuando todo parece perdido. Gragg y Wakkai lideran con sabiduría y furia.</p>
+            <div class="fslide-stats">
+              <div class="fs-stat"><span class="fs-stat-icon">🌿</span><span>Regeneración y cura</span></div>
+              <div class="fs-stat"><span class="fs-stat-icon">🦁</span><span>Criaturas salvajes</span></div>
+              <div class="fs-stat"><span class="fs-stat-icon">💚</span><span>Bonus al daño recibido</span></div>
+            </div>
+            <a href="#codex" class="fslide-btn" style="border-color:#2db34a;color:#2db34a" data-goto-faction="Wild Root">VER PERSONAJES →</a>
+          </div>
+          <div class="fslide-right">
+            <div class="fslide-chars-showcase" id="showcase-wildroot">
+            </div>
+          </div>
+        </div>
+
+        <!-- Slide 4: The Hollowed -->
+        <div class="fslide" data-faction="The Hollowed">
+          <div class="fslide-left">
+            <div class="fslide-emblem" style="--fc:#c0392b">💀</div>
+            <div class="fslide-discover">DESCUBRE: THE HOLLOWED</div>
+            <h3 class="fslide-name" style="color:#c0392b">The Hollowed</h3>
+            <p class="fslide-desc">La oscuridad encarnada. The Hollowed son espectros y monstruos que traen muerte y corrupción al campo de batalla. Sus tropas se alimentan del caos, y sus héroes como Luviel y Kendra infligen daño acumulativo que ningún enemigo puede ignorar.</p>
+            <div class="fslide-stats">
+              <div class="fs-stat"><span class="fs-stat-icon">💀</span><span>Daño por muerte</span></div>
+              <div class="fs-stat"><span class="fs-stat-icon">🩸</span><span>Efectos negativos</span></div>
+              <div class="fs-stat"><span class="fs-stat-icon">☠</span><span>Explosión al morir</span></div>
+            </div>
+            <a href="#codex" class="fslide-btn" style="border-color:#c0392b;color:#c0392b" data-goto-faction="The Hollowed">VER PERSONAJES →</a>
+          </div>
+          <div class="fslide-right">
+            <div class="fslide-chars-showcase" id="showcase-hollowed">
+            </div>
+          </div>
+        </div>
+
+        <!-- Slide 5: Mecha Legion -->
+        <div class="fslide" data-faction="Mecha Legion">
+          <div class="fslide-left">
+            <div class="fslide-emblem" style="--fc:#e67e22">🤖</div>
+            <div class="fslide-discover">DESCUBRE: MECHA LEGION</div>
+            <h3 class="fslide-name" style="color:#e67e22">Mecha Legion</h3>
+            <p class="fslide-desc">La vanguardia tecnológica del conflicto. La Mecha Legion despliega robots de combate, androides asesinos y armas de destrucción masiva. Gadrum y Sixy lideran este ejército de acero que acumula daño con cada ataque y nunca cede terreno.</p>
+            <div class="fslide-stats">
+              <div class="fs-stat"><span class="fs-stat-icon">🤖</span><span>Tecnología avanzada</span></div>
+              <div class="fs-stat"><span class="fs-stat-icon">⚡</span><span>Acumulación de daño</span></div>
+              <div class="fs-stat"><span class="fs-stat-icon">🔩</span><span>Marcas de cazador</span></div>
+            </div>
+            <a href="#codex" class="fslide-btn" style="border-color:#e67e22;color:#e67e22" data-goto-faction="Mecha Legion">VER PERSONAJES →</a>
+          </div>
+          <div class="fslide-right">
+            <div class="fslide-chars-showcase" id="showcase-mecha">
+            </div>
+          </div>
+        </div>
+
+      </div><!-- /fslider-track -->
+      <button class="fslider-arrow right" id="fslider-next" aria-label="Siguiente">&#8250;</button>
+    </div>
+
+    <!-- Dots -->
+    <div class="fslider-dots" id="fslider-dots">
+      <button class="fdot active" data-idx="0"></button>
+      <button class="fdot" data-idx="1"></button>
+      <button class="fdot" data-idx="2"></button>
+      <button class="fdot" data-idx="3"></button>
+      <button class="fdot" data-idx="4"></button>
+    </div>
+  </div>
+  <div class="section-zigzag bottom dark"></div>
+</section>
+
+<!-- ===== TOOLBAR ===== -->
+<div class="toolbar-sticky" id="toolbar">
+  <div class="toolbar-inner">
+    <div class="search-box">
+      <span class="search-ico">🔍</span>
+      <input type="text" id="search-input" class="search-inp" placeholder="Buscar por nombre, facción, habilidad..." />
+    </div>
+    <div class="filter-group" id="type-filters">
+      <button class="ftab active" data-type="all">TODOS</button>
+      <button class="ftab" data-type="Heroe">⚔ HÉROES</button>
+      <button class="ftab" data-type="Tropa">🛡 TROPAS</button>
+    </div>
+    <div class="filter-group" id="faction-filters">
+      <button class="ftab" data-faction="all">Todas</button>
+      <button class="ftab" data-faction="Iron Order">Iron Order</button>
+      <button class="ftab" data-faction="Val Kyn">Val Kyn</button>
+      <button class="ftab" data-faction="Wild Root">Wild Root</button>
+      <button class="ftab" data-faction="The Hollowed">The Hollowed</button>
+      <button class="ftab" data-faction="Mecha Legion">Mecha Legion</button>
+    </div>
+    <div class="view-controls">
+      <button class="view-btn active" id="vgrid" title="Cuadrícula">⊞</button>
+      <button class="view-btn" id="vlist" title="Lista">☰</button>
+      <button class="import-btn" id="btn-import">📥 CSV</button>
+      <input type="file" id="csv-input" accept=".csv" style="display:none" />
+    </div>
+  </div>
+</div>
+
+<!-- ===== CODEX SECTION ===== -->
+<section class="codex-section" id="codex">
+  <div class="codex-inner">
+    <h2 class="section-title" id="heroes-title">HÉROES <span class="count-badge" id="heroes-count">0</span></h2>
+    <div class="char-grid" id="heroes-grid"></div>
+    <div class="empty-msg" id="heroes-empty" style="display:none">
+      <div class="em-icon">⚔</div>
+      <p>No se encontraron héroes con ese filtro.</p>
+    </div>
+  </div>
+</section>
+
+<section class="codex-section alt-section" id="troops-sec">
+  <div class="codex-inner">
+    <h2 class="section-title" id="troops-title">TROPAS <span class="count-badge" id="troops-count">0</span></h2>
+    <div class="char-grid" id="troops-grid"></div>
+    <div class="empty-msg" id="troops-empty" style="display:none">
+      <div class="em-icon">🛡</div>
+      <p>No se encontraron tropas con ese filtro.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FEATURES ===== -->
+<section class="features-section" id="features">
+  <div class="features-top-deco"></div>
+  <div class="features-inner">
+    <div class="eyebrow-center" style="color:#a96ee8">// MECÁNICAS DEL JUEGO</div>
+    <h2 class="section-title-lore" style="color:#fff">¿CÓMO SE JUEGA?</h2>
+    <div class="features-grid">
+      <div class="feature-card">
+        <div class="feat-icon">⚔</div>
+        <h3 class="feat-title">COMBATE TÁCTICO</h3>
+        <p class="feat-desc">Dos jugadores se enfrentan en duelos por turnos. Cada decisión cuenta. La posición de tus tropas en la arena puede cambiar el resultado de la batalla.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feat-icon">🏹</div>
+        <h3 class="feat-title">ELIGE TU HÉROE</h3>
+        <p class="feat-desc">23 héroes únicos con habilidades y triggers distintos. Cada héroe define un estilo de juego diferente y potencia a las tropas de su facción.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feat-icon">🛡</div>
+        <h3 class="feat-title">FORMA TU EJÉRCITO</h3>
+        <p class="feat-desc">Más de 90 tropas disponibles, desde Standard hasta Legacy. Combina las sinergias correctas para crear una formación imbatible.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feat-icon">💎</div>
+        <h3 class="feat-title">RAREZA Y PODER</h3>
+        <p class="feat-desc">4 niveles de rareza: Standard, Advanced, Elite y Legacy. Las cartas Legacy son las más poderosas y escasas del campo de batalla.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== ABOUT ===== -->
+<section class="about-section" id="about">
+  <div class="about-inner">
+    <div class="about-logo-wrap">
+      <img src="assets/logo2.jpeg" alt="Blitz Legacy Logo 2" class="about-logo" />
+    </div>
+    <div class="about-text">
+      <div class="eyebrow">// EL PROYECTO</div>
+      <h2 class="about-title">Blitz Legacy</h2>
+      <p>Un videojuego de estrategia por turnos donde dos jugadores se enfrentan eligiendo <strong>héroes</strong> y formando ejércitos con <strong>tropas</strong>. Inspirado en un clásico del pasado, reimaginado completamente al estilo de Andres Otero.</p>
+      <p>El motor del juego está siendo desarrollado en <strong>C++</strong> desde cero. Este codex es la base de datos viva de todos los personajes en desarrollo activo.</p>
+      <div class="about-credits">
+        <div class="credit">
+          <span class="cr-label">GAME DIRECTOR</span>
+          <span class="cr-val">Andres Otero</span>
+        </div>
+        <div class="credit">
+          <span class="cr-label">ENGINE</span>
+          <span class="cr-val">C++ Custom Engine</span>
+        </div>
+        <div class="credit">
+          <span class="cr-label">INSPIRADO EN</span>
+          <span class="cr-val">Wonder Wars</span>
+        </div>
+        <div class="credit">
+          <span class="cr-label">STATUS</span>
+          <span class="cr-val highlight">EN DESARROLLO ACTIVO</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer class="site-footer">
+  <div class="footer-bg"></div>
+  <div class="footer-content">
+    <img src="assets/logo1.jpeg" alt="" class="footer-logo" />
+    <div class="footer-factions">
+      <span style="color:#4a90d9">⚙ Iron Order</span>
+      <span style="color:#9b59d9">✦ Val Kyn</span>
+      <span style="color:#2db34a">🌿 Wild Root</span>
+      <span style="color:#c0392b">💀 The Hollowed</span>
+      <span style="color:#e67e22">🤖 Mecha Legion</span>
+    </div>
+    <p>© 2026 <strong>Blitz Legacy</strong> — Andres Otero. Todos los derechos reservados.</p>
+    <p class="footer-sub">Codex v1.0 — Base de datos en construcción · Impulsado por IA · Inspirado en Wonder Wars</p>
+  </div>
+</footer>
+
+<!-- ===== MODAL: ADD/EDIT ===== -->
+<div class="modal-overlay" id="modal-overlay">
+  <div class="modal-box" id="modal-box">
+    <button class="modal-close" id="modal-close" aria-label="Cerrar">✕</button>
+    <h2 class="modal-title" id="modal-title">NUEVO PERSONAJE</h2>
+    <form id="char-form" class="char-form" autocomplete="off">
+      <input type="hidden" id="edit-id" />
+      <div class="form-grid">
+        <div class="fg full"><label>NOMBRE / ID *</label><input id="f-id" placeholder="H1, T5..." /></div>
+        <div class="fg full"><label>NOMBRE ORIGINAL *</label><input id="f-name" placeholder="Nombre del personaje" required /></div>
+        <div class="fg"><label>NOMBRE OFICIAL</label><input id="f-newname" placeholder="Nombre final en juego" /></div>
+        <div class="fg"><label>TIPO *</label>
+          <select id="f-type" required>
+            <option value="">-- Seleccionar --</option>
+            <option value="Heroe">Héroe</option>
+            <option value="Tropa">Tropa</option>
+          </select>
+        </div>
+        <div class="fg"><label>FACCIÓN</label>
+          <select id="f-faction">
+            <option value="">-- Seleccionar --</option>
+            <option value="Iron Order">Iron Order</option>
+            <option value="Val Kyn">Val Kyn</option>
+            <option value="Wild Root">Wild Root</option>
+            <option value="The Hollowed">The Hollowed</option>
+            <option value="Mecha Legion">Mecha Legion</option>
+          </select>
+        </div>
+        <div class="fg"><label>RAREZA</label>
+          <select id="f-rarity">
+            <option value="">-- Seleccionar --</option>
+            <option value="Standard">Standard</option>
+            <option value="Advanced">Advanced</option>
+            <option value="Elite">Elite</option>
+            <option value="Legacy">Legacy</option>
+          </select>
+        </div>
+        <div class="fg"><label>ARENA (Nivel)</label><input type="number" id="f-arena" min="1" max="20" placeholder="1-15" /></div>
+        <div class="fg"><label>ATAQUE</label><div class="si"><input type="range" id="f-atk" min="0" max="100" value="20" oninput="document.getElementById('f-atk-v').textContent=this.value"/><span id="f-atk-v" class="sv">20</span></div></div>
+        <div class="fg"><label>VIDA (HP)</label><input type="number" id="f-vida" placeholder="280, 300..." /></div>
+        <div class="fg"><label>TRIGGER HABILIDAD</label><input id="f-trigger" placeholder="Al entrar, Final de ronda..." /></div>
+        <div class="fg full"><label>HABILIDAD / EFECTO</label><textarea id="f-skill" rows="2" placeholder="Descripción de la habilidad especial..."></textarea></div>
+        <div class="fg full"><label>DESCRIPCIÓN DEL PERSONAJE</label><textarea id="f-desc" rows="3" placeholder="Descripción visual y de lore..."></textarea></div>
+        <div class="fg full"><label>URL IMAGEN (opcional)</label><input id="f-img" placeholder="https://..." /></div>
+      </div>
+      <div class="form-actions">
+        <button type="button" class="btn-cancel" id="btn-cancel">CANCELAR</button>
+        <button type="submit" class="btn-primary">✓ GUARDAR</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<!-- ===== MODAL: VIEW ===== -->
+<div class="modal-overlay" id="view-overlay">
+  <div class="modal-box modal-view" id="view-box">
+    <button class="modal-close" id="view-close" aria-label="Cerrar">✕</button>
+    <div id="view-content"></div>
+  </div>
+</div>
+
+<!-- ===== TOAST ===== -->
+<div class="toast" id="toast"></div>
+
+<script src="app.js"></script>
+</body>
+</html>
